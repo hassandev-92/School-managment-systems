@@ -1,0 +1,50 @@
+### 15. CURRENT PROJECT STATUS
+
+Current phase: PHASE 1 – TEACHER MANAGEMENT (Backend by Hassan)
+
+Completed:
+- Backend framework confirmed: Flask (Python 3.14.11).
+- Database confirmed: MongoDB Atlas (cloud, M0 free cluster).
+- Virtual environment created inside backend/ (venv).
+- Libraries installed: Flask, Flask-Cors, pymongo, dnspython, python-dotenv.
+- requirements.txt generated with pip freeze.
+- MongoDB Atlas connection tested and working.
+- Flask server tested: http://127.0.0.1:5000/ and /test-db both working.
+
+Not yet done:
+- Teacher model (fields not decided yet).
+- Teacher APIs: Add (POST), View (GET), Update (PUT), Delete (DELETE).
+- Backend validation and API testing.
+- API documentation for Anamta and Ayesha.
+- Frontend work, GitHub branches and merging.
+
+NEXT STEP: Decide Teacher model fields, then build the four Teacher APIs.
+
+### 16. COMPLETED WORK LOG
+
+Step 1 – Backend Setup (DONE)
+
+Files created in backend/:
+- backend/app.py (Flask app, routes: "/" and "/test-db")
+- backend/config/__init__.py
+- backend/config/database.py (MongoClient, loads MONGO_URI and DB_NAME from .env)
+- backend/.env (MONGO_URI, DB_NAME=school_management; never share or push)
+- backend/.gitignore (venv/, __pycache__/, .env)
+- backend/requirements.txt
+- Empty folders: backend/models, backend/routes, backend/controllers
+
+How to run the backend:
+1. cd into the backend folder
+2. venv\Scripts\activate   (Windows)
+3. python app.py
+4. Server runs at http://127.0.0.1:5000
+
+Environment notes:
+- Windows machine. Run the server with "python app.py" only after venv is activated, so (venv) shows in the terminal.
+- Do not extract or unzip anything inside the backend folder.
+- Anamta and Ayesha install dependencies with: pip install -r requirements.txt
+
+Confirmed endpoints so far (only these exist):
+- GET / returns {"message": "SMS Backend is running"}
+- GET /test-db returns {"message": "MongoDB Atlas connected"}
+(Teacher endpoints do NOT exist yet.)
